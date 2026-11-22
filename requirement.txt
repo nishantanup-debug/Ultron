@@ -1,0 +1,19 @@
+# Python dependencies required to run the project/model
+requests
+beautifulsoup4
+ddgs
+Pillow
+
+# Optional Python dependencies (enable extra features)
+SpeechRecognition  # voice input (listen_once)
+PyAudio            # microphone backend for SpeechRecognition
+pytesseract        # OCR fallback for image/screen analysis
+
+# System/runtime requirements (not installed via pip)
+# - Python 3.x with Tkinter support for the desktop UI (e.g. python3-tk on Debian/Ubuntu)
+# - Ollama installed and running locally: http://localhost:11434
+# - Required Ollama model: qwen2.5:1.5b  (run: ollama pull qwen2.5:1.5b)
+# - Optional vision model for richer image analysis: moondream (run: ollama pull moondream)
+# - Text-to-speech engine: espeak-ng or espeak
+# - Tesseract OCR binary for pytesseract (e.g. tesseract-ocr package)
+# - Screen capture tool (one of): grim, gnome-screenshot, or ImageMagick import

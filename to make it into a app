@@ -1,0 +1,16 @@
+cat << 'EOF' > ~/.local/share/applications/ultron.desktop
+[Desktop Entry]
+Name=Utlron
+Comment=Native Neural Assistant HUD
+Exec=python3 /home/nishantanupam/Projects/Opensource/main.py
+Path=/home/nishantanupam/Projects/Opensource
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Utility;Development;
+EOF
+--------------------Add Ultron to Your  App Launcher---------------------------------
+
+chmod +x ~/.local/share/applications/ultron
+_desktop.py
+ ----------------run these commands to make it luachable--------------------------------
